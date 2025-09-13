@@ -1,0 +1,47 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>AYUSH Virtual Herbal Garden - Explore Traditional Medicine</title>
+    <meta name="description" content="Immersive virtual herbal garden showcasing traditional AYUSH medicine with 3D exploration, AI assistance, and gamified learning.">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'><text y='.9em' font-size='90'>🌿</text></svg>">
+</head>
+<body>
+    <!-- Navigation Header -->
+    <header class="header">
+        <div class="container">
+            <nav class="navbar">
+                <div class="navbar__brand">
+                    <span class="logo">🌿</span>
+                    <span class="brand-title">AYUSH Herbal Garden</span>
+                </div>
+                <div class="navbar__menu">
+                    <button class="nav-btn" onclick="showSection('home')">Home</button>
+                    <button class="nav-btn" onclick="showSection('garden')">3D Garden</button>
+                    <button class="nav-btn" onclick="showSection('library')">Plant Library</button>
+                    <button class="nav-btn" onclick="showSection('ar')">AR Experience</button>
+                    <button class="nav-btn" onclick="showSection('gamification')">Challenges</button>
+                    <button class="nav-btn" onclick="showSection('growing')">Growing Guide</button>
+                    <div class="language-selector">
+                        <select id="languageSelect" class="form-control" onchange="changeLanguage()">
+                            <option value="english">English</option>
+                            <option value="hindi">हिंदी</option>
+                            <option value="tamil">தமிழ்</option>
+                            <option value="bengali">বাংলা</option>
+                        </select>
+                    </div>
+                </div>
+            </nav>
+        </div>
+    </header>
+    <main id="main-content">
+        <!-- Sections are dynamically rendered via app.js -->
+    </main>
+    <footer>
+        <p>© 2025 AYUSH Herbal Garden &middot; Digital Heritage Project</p>
+    </footer>
+    <script defer src="app.js"></script>
+</body>
+</html>
